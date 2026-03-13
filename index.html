@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find PG & Hostels - Your Perfect Premium Stay</title>
+    <meta name="description" content="Search and find perfect PGs and Hostels. Explore verified properties, affordable rates, and excellent amenities for students and professionals.">
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "StayScout PG Finder",
+      "url": "https://www.stayscout.example.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.stayscout.example.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">StayScout.</a>
+            <nav class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#listings">Hostels</a>
+                <a href="#why-us">About Us</a>
+                <a href="#footer">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <span class="pill-badge">#1 PG Search Platform</span>
+                <h1>Find Your Perfect Second Home</h1>
+                <p>Discover verified PGs and Hostels with the best amenities for students and professionals. Zero brokerage, endless comfort.</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Enter city, locality or landmark..." aria-label="Search location">
+                    <div class="divider"></div>
+                    <select aria-label="Select property type">
+                        <option value="both">All Types</option>
+                        <option value="pg">PG Only</option>
+                        <option value="hostel">Hostels Only</option>
+                    </select>
+                    <button class="btn btn-primary" id="search-btn">Search Stays</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Listings Section -->
+        <section id="listings" class="listings-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Recommended Stays</h2>
+                    <p class="section-subtitle">Based on your recent aesthetic choices</p>
+                </div>
+                
+                <div class="grid-container">
+                    <!-- Listing Card 1 (Aligned with 2-bed image) -->
+                    <article class="listing-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=600&q=80" alt="Modern 2-sharing room with wooden beds and natural light" class="lazy-image" loading="lazy">
+                            <span class="badge badge-featured">Featured</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Cozy Retreat PG</h3>
+                                <span class="rating">★ 4.8</span>
+                            </div>
+                            <p class="location">Koramangala, Bangalore</p>
+                            <p class="room-type">Modern 2-Sharing AC Room</p>
+                            <div class="amenities">
+                                <span>WiFi</span>
+                                <span>AC</span>
+                                <span>Meals Included</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">₹12,500<span class="period">/mo</span></span>
+                                <a href="#" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Listing Card 2 (Aligned with 4-bed image) -->
+                    <article class="listing-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1623625434462-e5e42318ae49?auto=format&fit=crop&w=600&q=80" alt="Spacious 4-sharing hostel room setup" class="lazy-image" loading="lazy">
+                            <span class="badge badge-verified">✓ Verified</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Scholars Hub Hostel</h3>
+                                <span class="rating">★ 4.5</span>
+                            </div>
+                            <p class="location">North Campus, Delhi</p>
+                            <p class="room-type">Spacious 4-Sharing Room</p>
+                            <div class="amenities">
+                                <span>WiFi</span>
+                                <span>Laundry</span>
+                                <span>CCTV</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">₹6,500<span class="period">/mo</span></span>
+                                <a href="#" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Listing Card 3 -->
+                    <article class="listing-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80" alt="Premium single occupancy room" class="lazy-image" loading="lazy">
+                            <span class="badge badge-premium">Premium</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Urban Living Suites</h3>
+                                <span class="rating">★ 4.9</span>
+                            </div>
+                            <p class="location">Andheri West, Mumbai</p>
+                            <p class="room-type">Private Executive Room</p>
+                            <div class="amenities">
+                                <span>AC</span>
+                                <span>Gym Studio</span>
+                                <span>Housekeeping</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">₹22,000<span class="period">/mo</span></span>
+                                <a href="#" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Listing Card 4 -->
+                    <article class="listing-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=600&q=80" alt="Beautifully lit bedroom showing PG setup" class="lazy-image" loading="lazy">
+                            <span class="badge badge-verified">✓ Verified</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>The Sapphire Stay</h3>
+                                <span class="rating">★ 4.6</span>
+                            </div>
+                            <p class="location">HSR Layout, Bangalore</p>
+                            <p class="room-type">3-Sharing Standard Room</p>
+                            <div class="amenities">
+                                <span>WiFi</span>
+                                <span>Power Backup</span>
+                                <span>Meals</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">₹8,500<span class="period">/mo</span></span>
+                                <a href="#" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Listing Card 5 -->
+                    <article class="listing-card">
+                        <div class="card-image-wrapper">
+                            <img src="3.webp"alt="Minimalist single room in hostel" class="lazy-image" loading="lazy">
+                            <span class="badge badge-featured">Featured</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Zenith Hostels</h3>
+                                <span class="rating">★ 4.7</span>
+                            </div>
+                            <p class="location">Gachibowli, Hyderabad</p>
+                            <p class="room-type">Single Occupancy</p>
+                            <div class="amenities">
+                                <span>AC</span>
+                                <span>Gym</span>
+                                <span>Laundry</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">₹15,000<span class="period">/mo</span></span>
+                                <a href="#" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Listing Card 6 -->
+                    <article class="listing-card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80" alt="Cozy twin sharing hostel room" class="lazy-image" loading="lazy">
+                            <span class="badge badge-verified">✓ Verified</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Harmony PG</h3>
+                                <span class="rating">★ 4.4</span>
+                            </div>
+                            <p class="location">Viman Nagar, Pune</p>
+                            <p class="room-type">Twin Sharing Room</p>
+                            <div class="amenities">
+                                <span>WiFi</span>
+                                <span>Meals</span>
+                                <span>Security</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">₹10,500<span class="period">/mo</span></span>
+                                <a href="#" class="btn btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="view-all-container">
+                    <a href="#" class="btn btn-outline view-all-btn">View All Properties</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="why-us" class="features-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Why Choose StayScout?</h2>
+                    <p class="section-subtitle">We redefine how you discover your next living space.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Physically Verified</h3>
+                        <p>Every single property on our platform is physically audited by our team to guarantee safety, hygiene, and comfort.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💎</div>
+                        <h3>Premium Aesthetics</h3>
+                        <p>We feature spaces that don't just feel like a room, but a home. Clean, modern, and beautifully designed.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h3>Zero Brokerage</h3>
+                        <p>Connect directly with verified owners and property managers. No hidden fees or middleman commissions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2>StayScout.</h2>
+                <p>Curating the absolute best living spaces for students and young professionals. Find your aesthetic, find your home.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#hero">Start Search</a></li>
+                    <li><a href="#listings">Premium Hostels</a></li>
+                    <li><a href="#why-us">Our Guarantee</a></li>
+                    <li><a href="#">List Your Property</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Get in Touch</h3>
+                <p>Email: stayscout@gmail.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">X</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="LinkedIn">IN</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 StayScout Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Vanilla JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
